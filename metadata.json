@@ -1,0 +1,8 @@
+{
+  "name": "CampusFound",
+  "description": "The official lost and found network for our college campus - helping students recover ID cards, water bottles, and other belongings.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
